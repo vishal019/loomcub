@@ -16,15 +16,15 @@ export function Footer() {
             <div className="space-y-2 text-xs text-[#D3C7B6]">
               <p className="flex items-center gap-2">
                 <MapPin className="w-3.5 h-3.5 text-[#C9A49A]" />
-                14 Atelier Lane, Bandra West, Mumbai 400050
+                Brahmavar, Udupi Karnataka - 576213
               </p>
               <p className="flex items-center gap-2">
                 <Mail className="w-3.5 h-3.5 text-[#C9A49A]" />
-                care@loomcub.com
+                loomcub@gmail.com
               </p>
               <p className="flex items-center gap-2">
                 <Phone className="w-3.5 h-3.5 text-[#C9A49A]" />
-                +91 22 4890 2100 (Mon–Sat, 10 AM – 6 PM IST)
+                +91 98885 84684
               </p>
             </div>
             <div className="flex items-center gap-3 pt-1">
